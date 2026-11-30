@@ -26,6 +26,6 @@ jobs:
       github.event.pull_request.user.login == 'elisa-repo-updater[bot]'
     steps:
       - name: Automerge dependabot and repo-updater PR's
-        uses: elisa-actions/automerge@v1
+        uses: elisa-actions/automerge@v1.2.0
         with:
           github-token: ${{ secrets.DOPS_SRE_PAT }}

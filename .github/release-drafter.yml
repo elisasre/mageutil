@@ -1,24 +1,28 @@
 name-template: 'v$NEXT_PATCH_VERSION'
 tag-template: 'v$NEXT_PATCH_VERSION'
 categories:
+  - type: 'pre-exclude'
+    when:
+      label: 'skip-changelog'
   - title: 'Features'
-    labels:
-      - 'feature'
-      - 'enhancement'
+    when:
+      labels:
+        - 'feature'
+        - 'enhancement'
   - title: 'Bug Fixes'
-    labels:
-      - 'fix'
-      - 'bugfix'
-      - 'bug'
+    when:
+      labels:
+        - 'fix'
+        - 'bugfix'
+        - 'bug'
   - title: 'Maintenance'
-    labels:
-      - 'chore'
-      - 'dependencies'
+    when:
+      labels:
+        - 'chore'
+        - 'dependencies'
   - title: 'Security'
-    labels:
-      - 'security'
-exclude-labels:
-  - 'skip-changelog'
+    when:
+      label: 'security'
 change-template: '* $TITLE @$AUTHOR (#$NUMBER)'
 autolabeler:
   - label: 'chore'
